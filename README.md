@@ -98,9 +98,11 @@ Uma experiência cinematográfica de luxo para organizar, acompanhar e descobrir
 
 ## 📊 GitHub Stats | Estatísticas da Bilheteria
 
+## 📊 GitHub Stats | Estatísticas da Bilheteria
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=edvaldo26cs&show_icons=true&theme=dracula&hide=prs,contribs&border_radius=10&cache_seconds=1800" alt="Edvaldo's GitHub Stats" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=edvaldo26cs&layout=compact&theme=dracula&border_radius=10&cache_seconds=1800" alt="Top Languages" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=edvaldo26cs&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=edvaldo26cs&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 </p>
 
 <p align="center">
