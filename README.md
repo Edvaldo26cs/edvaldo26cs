@@ -101,11 +101,6 @@ Uma experiência cinematográfica de luxo para organizar, acompanhar e descobrir
 ## 📊 GitHub Stats | Estatísticas da Bilheteria
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=edvaldo26cs&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=edvaldo26cs&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/github/followers/edvaldo26cs?style=social" alt="GitHub followers"/>
   &nbsp;
   <img src="https://img.shields.io/github/stars/edvaldo26cs?style=social" alt="GitHub stars"/>
