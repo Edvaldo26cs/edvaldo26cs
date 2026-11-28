@@ -1,20 +1,10 @@
 <div align="center">
   <br/>
-  <img src="./edc.png" alt="Edvaldo Cavalcanti" width="125" hspace="18" />
-  <img src="./logos.png" alt="Universo Cinematográfico" width="205" hspace="18" />
+  <img src="./edc.png" alt="Edvaldo Cavalcanti" width="135" />
   <br/><br/>
 
   <h1>Edvaldo Cavalcanti</h1>
-  <h3>Full-Stack Developer & Product Builder</h3>
-
-  <h1>Edvaldo Cavalcanti</h1>
-  <h3>Full-Stack Developer & Product Builder</h3>
-
-  <p>
-    Construindo produtos digitais escaláveis com a mesma ambição,<br/>
-    ritmo e atenção aos detalhes de um grande filme.
-  </p>
-
+  
   <p>
     <a href="https://www.universocinematografico.com.br">
       <img src="https://img.shields.io/badge/▶%20Universo%20Cinematográfico-FFD700?style=for-the-badge&logoColor=111111" alt="Universo Cinematográfico" />
@@ -30,15 +20,21 @@
   </p>
 </div>
 
+<br/>
+
 ---
 
-### 🎬 Em Cartaz (Sobre Mim)
+<img src="./logos.png" alt="Universo Cinematográfico" width="190" align="right" />
 
-Sou desenvolvedor Full-Stack focado em transformar ideias em **produtos completos, performáticos e centrados na experiência do usuário**. Não escrevo apenas código — projeto a arquitetura, o fluxo de pagamentos, a interface e a entrega final.
+### Full-Stack Developer & Product Builder
+
+Construindo produtos digitais escaláveis com a mesma ambição, ritmo e atenção aos detalhes de um grande filme.
 
 - 🔭 **Foco atual:** Evoluindo o **Universo Cinematográfico**, uma plataforma SaaS completa para gestão, descoberta e análise de filmes e séries.
 - 🧠 **Interesses:** Arquitetura Full-Stack, interfaces fluidas com micro-interações, integração de Inteligência Artificial generativa e produtos digitais.
 - ⚡ **Filosofia:** Código limpo, tipagem forte e design intencional.
+
+<br clear="right"/>
 
 ---
 
