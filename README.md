@@ -1,6 +1,6 @@
 <div align="center">
   <!-- Dica: Se quiser usar a sua foto de perfil no topo, salve-a no repositório como 'avatar.png' e descomente a linha abaixo -->
-  <img src="./ed.jpg" alt="Edvaldo Cavalcanti" width="130" style="border-radius: 50%;"/>
+  <img src="./edc.png" alt="Edvaldo Cavalcanti" width="130" style="border-radius: 50%;"/>
   
   <img src="./logos.png" alt="Universo Cinematográfico" width="220"/>
 
