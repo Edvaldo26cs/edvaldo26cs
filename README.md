@@ -1,6 +1,6 @@
 <div align="center">
   <br/>
-  <img src="./logo.png" alt="Universo Cinematográfico" width="240"/>
+  <img src="./logos.png" alt="Universo Cinematográfico" width="240"/>
   <br/><br/>
 
   <h1>Edvaldo Cavalcanti</h1>
