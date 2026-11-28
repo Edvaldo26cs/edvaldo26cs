@@ -1,125 +1,100 @@
 <div align="center">
-  <img src="https://img.shields.io/badge/Universo%20Cinematográfico-Premium%20Experience-red?style=for-the-badge&logo=themoviedatabase&logoColor=white&color=8B0000" alt="Universo Cinematográfico" />
+  <img src="./logo.png" alt="Universo Cinematográfico" width="260"/>
   
-  <h1>🎬 Bem-vindo à Sessão Premium | Welcome to the Premium Screening</h1>
-  <h3>Edvaldo Cavalcanti – Full-Stack Developer Júnior</h3>
+  <br/><br/>
+
+  <img src="https://img.shields.io/badge/UNIVERS%20O%20CINEMATOGR%C3%81FICO-PREMIUM%20EXPERIENCE-8B0000?style=for-the-badge&logo=themoviedb&logoColor=white" />
+
+  <h1>🎬 SESSÃO PREMIUM</h1>
+  <h3>Edvaldo Cavalcanti</h3>
+  <p><em>Full-Stack Developer</em></p>
+
   <p>
-    Apaixonado por criar experiências web imersivas e escaláveis — como um blockbuster digital.<br/>
-    Passionate about building immersive and scalable web experiences — like a digital blockbuster.
+    Construindo experiências digitais<br/>
+    com a mesma ambição de um grande filme.
   </p>
 
   <br/>
 
-  <a href="https://www.universocinematografico.com.br" target="_blank">
-    <img src="https://img.shields.io/badge/Assista%20Agora%20-%20Universo%20Cinematográfico-FFD700?style=for-the-badge&logoColor=black" alt="Acesse o App" />
+  <a href="https://www.universocinematografico.com.br">
+    <img src="https://img.shields.io/badge/▶%20ASSISTIR%20AGORA-FFD700?style=for-the-badge&labelColor=111111" />
   </a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/edvaldo-cavalcanti-da-silva-neto-74a550180/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:edvaldonetto@hotmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  &nbsp;
+  <a href="https://www.linkedin.com/in/edvaldo-cavalcanti-da-silva-neto-74a550180/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </div>
 
 ---
 
-## 👋 Sobre mim | About Me
+### 🎥 O Diretor
 
-Desenvolvedor Full-Stack Júnior com foco em criar produtos completos, com boa experiência de usuário e código limpo.  
-Gosto de transformar ideias em aplicações reais — do zero ao deploy.
+Desenvolvedor Full-Stack apaixonado por criar produtos completos,  
+com boa experiência de usuário e código limpo.
 
-Atualmente construindo o **Universo Cinematográfico**, uma plataforma premium de gerenciamento de filmes e séries com recomendações por IA, assinaturas e dashboard inteligente.
-
-> Full-Stack Junior Developer focused on building complete products with great UX and clean code.  
-> Currently building **Universo Cinematográfico** — a premium movie & series management platform with AI recommendations, subscriptions and a smart dashboard.
+Atualmente dirigindo o **Universo Cinematográfico** —  
+uma plataforma premium de gerenciamento de filmes e séries.
 
 ---
 
-## 🌟 Sessão Principal | Featured Screening
+### 🌟 Em Cartaz
 
-### 🎬 Universo Cinematográfico
+#### Universo Cinematográfico
 
-Sua plataforma premium de gerenciamento de filmes e séries.  
-Uma experiência cinematográfica de luxo para organizar, acompanhar e descobrir conteúdos.
+Uma experiência cinematográfica de luxo para organizar,  
+acompanhar e descobrir filmes e séries.
 
-**O que eu construí de ponta a ponta:**
+**Principais cenas:**
 
-- Autenticação completa + controle de sessões (Supabase Auth)
-- Dashboard inteligente com progresso granular (filmes e episódios)
+- Autenticação + sessões com Supabase
+- Dashboard inteligente com progresso granular
 - Recomendações personalizadas com Google Gemini
-- Sistema de assinaturas premium (Mercado Pago + Pix)
-- Estatísticas detalhadas, reviews e visualizações
-- Interface moderna e animada (Framer Motion + Shadcn/UI)
-- Integração com APIs de filmes (TMDB / OMDb)
-
-**Tech Stack Premium:**
-- **Front-end:** React 19 · Tailwind CSS · Shadcn/UI · Framer Motion · React Hook Form + Zod
-- **Back-end & Infra:** Node.js · Express · Supabase (Auth + Realtime + PostgreSQL)
-- **Integrações:** Google Generative AI · Mercado Pago · Axios · Recharts
-
-🔗 **Acesse agora:** [www.universocinematografico.com.br](https://www.universocinematografico.com.br)  
-🔗 **Repositório:** [github.com/Edvaldo26cs/gerenciadordefilmes](https://github.com/Edvaldo26cs/gerenciadordefilmes)
-
-*(Em evolução constante — como um clássico que ganha remasterização!)*
-
----
-
-## 🛠️ Tecnologias & Ferramentas | Technologies & Tools
-
-### 💻 Front-End (Tela Grande)
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="48" height="48" alt="React"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="48" height="48" alt="HTML5"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="48" height="48" alt="CSS3"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="48" height="48" alt="Tailwind"/>
-</p>
-
-### 🧠 Back-End & Infra (Bastidores)
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="48" height="48" alt="Node.js"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="48" height="48" alt="Express"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="48" height="48" alt="Supabase"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="48" height="48" alt="PostgreSQL"/>
-</p>
-
-### 🧰 Ferramentas & Outros
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="48" height="48" alt="GitHub"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vite/vite-original.svg" width="48" height="48" alt="Vite"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="48" height="48" alt="Figma"/>
-</p>
-
----
-
-## 📊 GitHub Stats | Estatísticas da Bilheteria
-
-## 📊 GitHub Stats | Estatísticas da Bilheteria
-
-## 📊 GitHub Stats | Estatísticas da Bilheteria
+- Assinaturas premium (Mercado Pago + Pix)
+- Interface moderna com Framer Motion + Shadcn/UI
+- Integração com TMDB / OMDb
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/edvaldo26cs?style=social" alt="GitHub followers"/>
+  <a href="https://www.universocinematografico.com.br">
+    <img src="https://img.shields.io/badge/▶%20ENTRAR%20NA%20PLATAFORMA-FFD700?style=for-the-badge&labelColor=111" />
+  </a>
   &nbsp;
-  <img src="https://img.shields.io/github/stars/edvaldo26cs?style=social" alt="GitHub stars"/>
+  <a href="https://github.com/Edvaldo26cs/gerenciadordefilmes">
+    <img src="https://img.shields.io/badge/📂%20VER%20O%20CÓDIGO-1a1a1a?style=for-the-badge" />
+  </a>
 </p>
 
 ---
 
-## 📫 Vamos conversar? | Let's talk
+### 🛠️ Bastidores Técnicos
 
-Estou aberto a oportunidades como **Desenvolvedor Full-Stack Júnior**.  
-Se gostou do que viu, vamos trocar uma ideia!
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vite/vite-original.svg" width="40" height="40"/>
+</p>
 
-- 🔗 [LinkedIn](https://www.linkedin.com/in/edvaldo-cavalcanti-da-silva-neto-74a550180/)
-- 🌐 [Universo Cinematográfico](https://www.universocinematografico.com.br)
-- 💻 [GitHub](https://github.com/Edvaldo26cs)
+---
+
+### 📊 Bilheteria
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=edvaldo26cs&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=FFD700&icon_color=FFD700&text_color=e6e6e6" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=edvaldo26cs&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=FFD700&text_color=e6e6e6" height="160"/>
+</p>
 
 ---
 
 <div align="center">
-  <p><em>"Todo grande filme começa com um bom roteiro. Todo grande produto começa com código bem escrito."</em></p>
-  <p>⭐ Se curtiu o projeto, deixa uma estrela no repositório!</p>
+  <br/>
+  <p><em>"Todo grande filme começa com um bom roteiro.<br/>
+  Todo grande produto começa com código bem escrito."</em></p>
+  
+  <br/>
+  
+  <p>⭐ Deixa sua estrela se curtiu o projeto</p>
 </div>
