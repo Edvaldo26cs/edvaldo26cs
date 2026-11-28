@@ -1,8 +1,16 @@
 <div align="center">
-  <!-- Dica: Se quiser usar a sua foto de perfil no topo, salve-a no repositório como 'avatar.png' e descomente a linha abaixo -->
-  <img src="./edc.png" alt="Edvaldo Cavalcanti" width="130" style="border-radius: 50%;"/>
-  
-  <img src="./logos.png" alt="Universo Cinematográfico" width="220"/>
+  <br/>
+  <table>
+    <tr>
+      <td align="center" valign="middle">
+        <img src="./edc.png" alt="Edvaldo Cavalcanti" width="125" style="border-radius: 50%;"/>
+      </td>
+      <td width="36"></td>
+      <td align="center" valign="middle">
+        <img src="./logos.png" alt="Universo Cinematográfico" width="210"/>
+      </td>
+    </tr>
+  </table>
 
   <h1>Edvaldo Cavalcanti</h1>
   <h3>Full-Stack Developer & Product Builder</h3>
