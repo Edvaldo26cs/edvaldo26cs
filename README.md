@@ -1,16 +1,11 @@
 <div align="center">
   <br/>
-  <table>
-    <tr>
-      <td align="center" valign="middle">
-        <img src="./edc.png" alt="Edvaldo Cavalcanti" width="125" style="border-radius: 50%;"/>
-      </td>
-      <td width="36"></td>
-      <td align="center" valign="middle">
-        <img src="./logos.png" alt="Universo Cinematográfico" width="210"/>
-      </td>
-    </tr>
-  </table>
+  <img src="./edc.png" alt="Edvaldo Cavalcanti" width="125" hspace="18" />
+  <img src="./logos.png" alt="Universo Cinematográfico" width="205" hspace="18" />
+  <br/><br/>
+
+  <h1>Edvaldo Cavalcanti</h1>
+  <h3>Full-Stack Developer & Product Builder</h3>
 
   <h1>Edvaldo Cavalcanti</h1>
   <h3>Full-Stack Developer & Product Builder</h3>
